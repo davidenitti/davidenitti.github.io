@@ -1,53 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Curriculum vitae of Davide Nitti, Senior Machine Learning Engineer specializing in computer vision, probabilistic models, and event-based cameras." />
-  <meta name="theme-color" content="#f4f4ef" />
-  <title>Curriculum Vitae — Davide Nitti</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Curriculum vitae of Davide Nitti, Senior Machine Learning Engineer specializing in computer vision, probabilistic models, and event-based cameras.">
+<meta name="theme-color" content="#101b2c">
+<title>Curriculum Vitae — Davide Nitti</title>
+<style>
+:root{--navy:#101b2c;--ink:#172337;--muted:#58697e;--accent:#84d5df;--line:#dde4ec;--bg:#f8fafc;--width:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #269bb2;outline-offset:5px;border-radius:3px}.wrap{width:min(var(--width),calc(100% - 72px));margin:auto}.masthead{background:var(--navy);color:white}.nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid #ffffff20}.brand{font-weight:750;letter-spacing:-.06em;font-size:23px}.brand span{color:var(--accent)}.nav-links{display:flex;gap:28px;align-items:center;font-size:14px;color:#cbd6e5}.nav-links a:hover,.hero-links a:hover{color:var(--accent)}.nav-links [aria-current]{color:#fff;font-weight:650}.hero{padding:42px 0 46px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px}.hero h1{font-size:clamp(38px,5vw,60px);font-weight:660;letter-spacing:-.055em;line-height:1.04;margin:0 0 10px}.role{font-size:clamp(19px,2.4vw,25px);color:#c4d2e3;letter-spacing:-.025em;margin:0 0 14px}.hero-links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#b1c2d6}.cv-label{color:#90a5bc;font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:650;margin-bottom:12px}.cv-layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:48px;align-items:start;padding-top:40px;padding-bottom:24px}.outline{position:sticky;top:24px;padding-top:5px}.outline h2{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}.outline a{display:block;color:#456581;font-size:14px;padding:8px 0 8px 14px;border-left:1px solid var(--line)}.outline a:hover{border-left:2px solid #456581;padding-left:13px;color:var(--ink)}.cv-section{padding:0 0 30px;margin:0 0 30px;border-bottom:1px solid var(--line)}.cv-section:last-child{margin-bottom:0;border:0}.cv-section h2{font-size:clamp(23px,2.7vw,29px);font-weight:670;letter-spacing:-.035em;line-height:1.2;margin:0 0 20px}.cv-entry{display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;padding:17px 0;border-top:1px solid var(--line)}.cv-entry:first-of-type{border-top:0;padding-top:0}.cv-entry:last-of-type{padding-bottom:0}.cv-date{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px;font-weight:500;line-height:1.6}.cv-entry h3{margin:0 0 5px;font-weight:650;font-size:17px;letter-spacing:-.015em;line-height:1.35}.cv-entry p{margin:6px 0;color:var(--muted);font-size:14px}.cv-entry p.cv-place{color:#456581;font-size:13px;font-weight:600;margin:0 0 7px}.cv-entry ul{padding-left:19px;margin:8px 0 0;font-size:14px;color:var(--muted)}.cv-entry li+li{margin-top:5px}.cv-entry-wide{display:block}.cv-entry ul.cv-skill-list{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:10px 0 0}.cv-skill-list li{font-size:12px;padding:5px 10px;border:1px solid #dce5ef;border-radius:5px;background:#edf2f8;color:#456581;margin:0!important}.summary{color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 15px}.cv-entry strong{font-weight:650;color:#35475e}footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px}footer a:hover{text-decoration:underline}
+@media(max-width:850px){.wrap{width:calc(100% - 48px)}.cv-layout{grid-template-columns:1fr;gap:24px;padding-top:28px}.outline{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-bottom:15px;border-bottom:1px solid var(--line)}.outline h2{width:100%;margin-bottom:0}.outline a{border:0;padding:0;font-size:13px}.outline a:hover{border:0;padding:0;text-decoration:underline}}
+@media(max-width:560px){.wrap{width:calc(100% - 36px)}.nav{flex-wrap:wrap;gap:10px;padding:16px 0}.nav-links{gap:17px;font-size:13px;flex-wrap:wrap}.hero{display:block;padding:32px 0}.cv-entry{grid-template-columns:1fr;gap:4px;padding:15px 0}.cv-date{padding:0}.cv-section{padding-bottom:23px;margin-bottom:23px}.cv-section h2{margin-bottom:16px}.cv-entry h3{font-size:16px}.hero-links{gap:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A4;margin:16mm 16mm 16mm}
+@media print{body{background:#fff;font-size:10pt;color:#172337}.wrap{width:100%;max-width:none}.masthead{background:#fff;color:var(--ink)}.nav,.outline,footer{display:none!important}.hero{padding:0 0 14px;border-bottom:1px solid #aeb8c5}.hero h1{font-size:30pt;color:var(--ink)}.role{color:#35475e;font-size:13pt;margin-bottom:5px}.cv-label,.hero-links{color:#58697e}.cv-layout{display:block;padding-top:16px}.cv-section{margin:0 0 16px;padding:0 0 12px}.cv-section h2{font-size:16pt;margin:0 0 12px;break-after:avoid}.cv-entry{grid-template-columns:125px minmax(0,1fr);gap:14px;padding:10px 0;break-inside:avoid}.cv-entry-wide{display:block}.cv-entry h3{font-size:11pt}.cv-entry p,.cv-entry ul,.summary{font-size:9.5pt;line-height:1.5}.cv-date,.cv-entry p.cv-place{font-size:9pt}.cv-skill-list li{background:none;border:0;padding:0 10px 0 0}a{text-decoration:none}}
+</style>
 </head>
-<body>
-  <header class="site-header" id="top">
-    <a class="brand" href="index.html" aria-label="Davide Nitti home">Davide Nitti</a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="CV.html" aria-current="page">CV</a>
-      <a href="index.html#publications">Publications</a>
-      <a href="index.html#github">GitHub</a>
-      <a class="nav-contact" href="https://fr.linkedin.com/in/davide-nitti-44170619" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-    </nav>
-  </header>
-
-  <main class="cv-main section-pad">
-    <section class="cv-hero" aria-labelledby="cv-title">
-      <h1 id="cv-title">Davide Nitti · Curriculum vitae</h1>
-      <p class="cv-intro">Machine learning researcher with a background in probabilistic models, reinforcement learning, computer vision, and logic programming.</p>
-    </section>
-
-    <section class="cv-section" aria-labelledby="profile-title">
-      <div class="cv-section-heading">
-        <p class="eyebrow">01 · Overview</p>
-        <h2 id="profile-title">Profile</h2>
-      </div>
-      <div class="cv-entries">
-        <article class="cv-entry cv-entry-wide">
+<body id="top">
+<header class="masthead"><div class="wrap">
+<nav class="nav" aria-label="Primary navigation"><a class="brand" href="index.html" aria-label="Davide Nitti home">DN<span>.</span></a><div class="nav-links"><a href="index.html#projects">Projects</a><a href="index.html#publications">Publications</a><a href="#top" aria-current="page">CV</a><a href="index.html#contact">Contact</a></div></nav>
+<div class="hero"><div><div class="cv-label">Curriculum vitae</div><h1>Davide Nitti</h1><p class="role">Senior Machine Learning Engineer</p><div class="hero-links"><span>Paris, France</span><a href="https://github.com/davidenitti">GitHub ↗</a><a href="https://scholar.google.com/citations?user=Z5vPH3EAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://fr.linkedin.com/in/davide-nitti-44170619">LinkedIn ↗</a></div></div></div>
+</div></header>
+<div class="wrap cv-layout">
+<aside class="outline"><nav aria-label="CV sections"><h2>On this page</h2><a href="#profile-title">Profile</a><a href="#experience-title">Work experience</a><a href="#education-title">Education &amp; research</a><a href="#skills-title">Skills</a><a href="#awards-title">Awards</a></nav></aside>
+<main>
+<section class="cv-section" aria-labelledby="profile-title"><h2 id="profile-title">Profile</h2><p class="summary">Machine learning researcher with a background in probabilistic models, reinforcement learning, computer vision, and logic programming.</p>
+<article class="cv-entry cv-entry-wide">
           <div>
             <h3>Machine Learning &amp; Computer Vision</h3>
             <p>My main areas of expertise include machine learning, computer vision, Monte Carlo methods, Bayesian inference, reinforcement learning, Markov decision processes, relational learning, and logic programming.</p>
             <p>I am particularly interested in reinforcement learning and deep learning, as well as their intersection.</p>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="cv-section" aria-labelledby="experience-title">
-      <div class="cv-section-heading">
-        <p class="eyebrow">02 · Career</p>
-        <h2 id="experience-title">Work experience</h2>
-      </div>
-      <div class="cv-entries">
-        <article class="cv-entry">
+</section>
+<section class="cv-section" aria-labelledby="experience-title"><h2 id="experience-title">Work experience</h2>
+<article class="cv-entry">
           <div class="cv-date">Sep 2017—Present</div>
           <div>
             <h3>Senior Machine Learning Engineer</h3>
@@ -55,8 +42,7 @@
             <p>Prophesee produces neuromorphic, event-based cameras. I develop machine learning models for these cameras, including models for object detection and optical flow.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">Feb—Jul 2010</div>
           <div>
             <h3>Software Developer</h3>
@@ -64,8 +50,7 @@
             <p>Analyzed and developed both server-side and client-side browser games.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">Aug 2007—Jul 2008</div>
           <div>
             <h3>Research Project</h3>
@@ -73,8 +58,7 @@
             <p>Collaborated on the “Neuroweb” project, which focused on integrating and sharing information and knowledge in neurology and neuroscience.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">Sep 2007—Jul 2008</div>
           <div>
             <h3>Collaboration</h3>
@@ -87,16 +71,9 @@
             </ul>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="cv-section" aria-labelledby="education-title">
-      <div class="cv-section-heading">
-        <p class="eyebrow">03 · Study</p>
-        <h2 id="education-title">Education &amp; research</h2>
-      </div>
-      <div class="cv-entries">
-        <article class="cv-entry">
+</section>
+<section class="cv-section" aria-labelledby="education-title"><h2 id="education-title">Education &amp; research</h2>
+<article class="cv-entry">
           <div class="cv-date">Aug 2016—Feb 2017</div>
           <div>
             <h3>Postdoctoral Researcher</h3>
@@ -109,8 +86,7 @@
             </ul>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">Mar 2011—Aug 2016</div>
           <div>
             <h3>PhD in Engineering Science (Computer Science)</h3>
@@ -125,8 +101,7 @@
             </ul>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">Oct—Dec 2010</div>
           <div>
             <h3>Internship</h3>
@@ -134,8 +109,7 @@
             <p>Internship in the EU FP7 Humanobs project, whose goal was to learn socio-communicative skills by observing and imitating people.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">2005—2009</div>
           <div>
             <h3>Master’s Degree in Computer Systems Engineering</h3>
@@ -145,8 +119,7 @@
             <p>Main topics included mathematics, computer science, electronics, control, and physics.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">2002—2005</div>
           <div>
             <h3>Bachelor’s Degree in Computer Systems Engineering</h3>
@@ -156,8 +129,7 @@
             <p>Main topics included mathematics, computer science, electronics, control, and physics.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">1997—2002</div>
           <div>
             <h3>Diploma di Perito Informatico</h3>
@@ -166,16 +138,9 @@
             <p>Main topics included mathematics, physics, chemistry, computer science, and electronics.</p>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="cv-section" aria-labelledby="skills-title">
-      <div class="cv-section-heading">
-        <p class="eyebrow">04 · Toolkit</p>
-        <h2 id="skills-title">Skills</h2>
-      </div>
-      <div class="cv-entries">
-        <article class="cv-entry">
+</section>
+<section class="cv-section" aria-labelledby="skills-title"><h2 id="skills-title">Skills</h2>
+<article class="cv-entry">
           <div class="cv-date">Languages &amp; frameworks</div>
           <div>
             <h3>Technical stack</h3>
@@ -194,40 +159,24 @@
             </ul>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section class="cv-section" aria-labelledby="awards-title">
-      <div class="cv-section-heading">
-        <p class="eyebrow">05 · Recognition</p>
-        <h2 id="awards-title">Awards</h2>
-      </div>
-      <div class="cv-entries">
-        <article class="cv-entry">
+</section>
+<section class="cv-section" aria-labelledby="awards-title"><h2 id="awards-title">Awards</h2>
+<article class="cv-entry">
           <div class="cv-date">2012—2015</div>
           <div>
             <h3>PhD Scholarship</h3>
             <p>IWT scholarship for strategic basic research from the government agency for Innovation by Science and Technology.</p>
           </div>
         </article>
-
-        <article class="cv-entry">
+<article class="cv-entry">
           <div class="cv-date">ECML / PKDD 2015</div>
           <div>
             <h3>Best Student Paper — Machine Learning Journal Award</h3>
             <p>D. Nitti, V. Belle, and L. De Raedt. “Planning in Discrete and Continuous Markov Decision Processes by Probabilistic Programming.”</p>
           </div>
         </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>© <span id="year"></span> Davide Nitti</span>
-    <span class="cv-footer-note">Curriculum vitae</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script src="site.js"></script>
-</body>
-</html>
+</section>
+</main></div>
+<footer class="wrap"><span>© <span id="year"></span> Davide Nitti</span><a href="#top">Back to top ↑</a></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
